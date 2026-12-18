@@ -87,7 +87,7 @@ SWIO_LON = (41.0, 60.5)
 FACTEUR = 12                        # 12 km x 12 = ~144 km, proche de la grille du GCM
 
 # --- Apprentissage ------------------------------------------------------------
-EPOCHS = 10                        # maximum : l'early stopping arrete avant
+EPOCHS = 40                        # maximum : l'early stopping arrete avant
 BATCH_SIZE = 8
 LEARNING_RATE = 1e-3
 PATIENCE = 10                       # epoques sans progres avant l'arret
